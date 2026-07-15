@@ -1,0 +1,121 @@
+.seat-page{
+
+    padding:120px 0;
+
+    min-height:100vh;
+
+    background:#0b0b0f;
+
+    color:white;
+
+}
+
+.screen{
+
+    width:70%;
+
+    margin:auto;
+
+    background:white;
+
+    color:black;
+
+    text-align:center;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    margin-bottom:50px;
+
+}
+
+.seat-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,80px);
+
+    gap:20px;
+
+    justify-content:center;
+
+}
+
+.seat{
+
+    width:80px;
+
+    height:80px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#222;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.seat:hover{
+
+    background:#8B5CF6;
+
+}
+
+.selected{
+
+    background:#8B5CF6 !important;
+
+}
+
+.booking-summary{
+
+    margin-top:60px;
+
+    text-align:center;
+
+}
+
+.booking-summary h4{
+
+    color:white;
+
+}
+
+.booking-summary p{
+
+    color:#bdbdbd;
+
+}
+
+.booking-summary .btn{
+
+    background:#8B5CF6;
+
+    border:none;
+
+    padding:12px 30px;
+
+}
+
+.booking-summary .btn:hover{
+
+    background:#6d28d9;
+
+}
+
+.ticket-box button{
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

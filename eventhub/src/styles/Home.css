@@ -1,0 +1,47 @@
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#0B0B0F;
+
+    padding-top:80px;
+
+}
+
+.hero h1{
+
+    font-size:65px;
+
+    font-weight:bold;
+
+    color:white;
+
+}
+
+.hero p{
+
+    color:#bdbdbd;
+
+    font-size:20px;
+
+    margin:25px 0;
+
+    line-height:1.8;
+
+}
+
+.hero-image{
+
+    width:100%;
+
+    max-width:550px;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 40px rgba(139,92,246,.35);
+
+}

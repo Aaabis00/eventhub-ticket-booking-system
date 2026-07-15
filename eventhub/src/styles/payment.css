@@ -1,0 +1,82 @@
+.payment-page{
+
+    padding:120px 0;
+
+    min-height:100vh;
+
+    background:#0b0b0f;
+
+    color:white;
+
+}
+
+.payment-card,
+.summary-card{
+
+    background:#15151d;
+
+    padding:35px;
+
+    border-radius:20px;
+
+}
+
+.summary-card{
+
+    position:sticky;
+
+    top:120px;
+
+}
+
+.form-control{
+
+    background:#222;
+
+    border:none;
+
+    color:white;
+
+}
+
+.form-control:focus{
+
+    background:#222;
+
+    color:white;
+
+    box-shadow:none;
+
+}
+
+.btn-primary{
+
+    background:#8B5CF6;
+
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:#6d28d9;
+
+}
+
+.btn-success{
+
+    background:#8B5CF6;
+
+    border:none;
+
+    width:100%;
+
+    padding:12px;
+
+}
+
+.btn-success:hover{
+
+    background:#6d28d9;
+
+}

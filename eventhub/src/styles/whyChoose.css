@@ -1,0 +1,43 @@
+.why-choose{
+    padding:80px 0;
+}
+
+.feature-card{
+    background:#15151d;
+    border-radius:18px;
+    padding:35px 25px;
+    transition:.3s;
+    height:100%;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(139,92,246,.35);
+}
+
+.feature-icon{
+    width:80px;
+    height:80px;
+    margin:0 auto 25px;
+    background:#8B5CF6;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.feature-icon i{
+    font-size:30px;
+    color:white;
+}
+
+.feature-card h4{
+    color:white;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.feature-card p{
+    color:#bdbdbd;
+    margin-bottom:0;
+}

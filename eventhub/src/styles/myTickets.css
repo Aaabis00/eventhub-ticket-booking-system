@@ -1,0 +1,95 @@
+.mytickets-page{
+
+    background:#0b0b0f;
+
+    min-height:100vh;
+
+    padding:120px 0;
+
+    color:white;
+
+}
+
+.ticket-history-card{
+
+    display:flex;
+
+    background:#15151d;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+
+}
+
+.ticket-history-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 10px 30px rgba(139,92,246,.35);
+
+}
+
+.ticket-history-card img{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.ticket-content{
+
+    padding:25px;
+
+    flex:1;
+
+}
+
+.ticket-content h3{
+
+    margin-bottom:20px;
+
+    color:white;
+
+}
+
+.ticket-content p{
+
+    color:#cfcfcf;
+
+    margin-bottom:10px;
+
+}
+
+.ticket-content h4{
+
+    color:#8B5CF6;
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+}
+
+@media(max-width:768px){
+
+.ticket-history-card{
+
+    flex-direction:column;
+
+}
+
+.ticket-history-card img{
+
+    width:100%;
+
+}
+
+}
